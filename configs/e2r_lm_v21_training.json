@@ -1,0 +1,150 @@
+{
+  "artifact_sha256": {
+    "donors.jsonl": "87a96073689ab0c0a4177289f4d7b1e16470bd5ed3b42ba8a8e7dda8d4c10611",
+    "output_sha256.json": "c917080e4b3e0ca117c1bb0f3043625198f19f9895ed4c2f9997849d6c26a22f",
+    "pools.json": "79a2dab450b2a9176e576dff58412eecd7c66369bae6b78d2ba0d068d9e3e8bc",
+    "report.json": "74974b6a7b002ddca78167c951597b88793ead1157313586dea3807e5500d92c"
+  },
+  "audit_code_sha256": "10fb3d080fb3f71d56954c5e4c39bcf5b9835b49dff3e3d03ced8393de64dc2a",
+  "authorization": "external_review_required; flags_do_not_grant_permission",
+  "bundle_sha256": "b48f8406784dbeaded8e9c3a11bddd2d55a6c496660a59f4bc158d701238dde8",
+  "canonical_mapping_sha256": "5d7e809c4538cd87a53e6e3aa1d31c2576e8a0e3d822fb653956c77a973d6aef",
+  "dynamic_donor_selection": false,
+  "evaluation": {
+    "additional_metrics": [
+      "accuracy",
+      "per_class_precision",
+      "per_class_recall",
+      "per_class_f1",
+      "support",
+      "confusion_matrix"
+    ],
+    "batch_size": 8,
+    "checkpoint_selection": {
+      "direction": "maximize",
+      "metric": "macro_f1",
+      "tie_break": "earliest_epoch"
+    },
+    "early_stopping": false,
+    "evaluator": "tutoring_context.evaluation.evaluate_dev",
+    "frequency": "each_epoch",
+    "label_order": [
+      "focus",
+      "probing",
+      "telling",
+      "generic"
+    ],
+    "partition": "dev",
+    "primary_metric": "macro_f1",
+    "require_complete_population": true,
+    "research_test_allowed": false,
+    "test_policy": "sealed_during_milestone; separate final-evaluation authorization required",
+    "zero_division": 0
+  },
+  "experiment": "E2R-LM-v2.1",
+  "experiment_id": "e2r-lm-v2.1-mathdial-v1-seed42-dev",
+  "historical_e2_run_sha256": "9f578933785d8e9f6942e289c9b320708509e2f312d21f2acf366e20ad81009a",
+  "initialization": {
+    "allow_e1_finetuned_weights": false,
+    "allow_e2_finetuned_weights": false,
+    "source": "original_pretrained_base"
+  },
+  "input_encoding_sha256": {
+    "dev": "db5cc261fcd063d8058075003bb6cd03884ef8ffacbe1cc8630a67f5dac785c7",
+    "train": "fc01c6eb093551283156e0f63e49a23b9ca7874c0251bd29654a0c0c031f6bf3"
+  },
+  "model": {
+    "architecture": "RobertaForSequenceClassification",
+    "fine_tune_encoder": true,
+    "identifier": "FacebookAI/roberta-base",
+    "revision": "e2da8e2f811d1448a5b465c236feacd80ffbac7b",
+    "revision_status": "verified",
+    "trust_remote_code": false
+  },
+  "output": "runs/e2r-lm-v2.1-mathdial-v1-seed42-dev",
+  "overwrite": false,
+  "parent_e2_config_sha256": "bdbf577a1ee2a8453393730541936794f5b4c390133ae9c4e7ba3f2970ddd805",
+  "protocol_version": "e2r-lm-v2.1-training-v1",
+  "reproducibility": {
+    "cross_environment_bitwise_reproducibility_guaranteed": false,
+    "cublas_workspace_config": ":4096:8",
+    "cudnn_benchmark": false,
+    "cudnn_deterministic": true,
+    "dataloader_workers": 0,
+    "deterministic_algorithms_warn_only": false,
+    "python_hash_seed": 42,
+    "seed": 42,
+    "seed_dataloader_generator_and_workers": true,
+    "seed_numpy": true,
+    "seed_python": true,
+    "seed_torch_cpu_and_cuda": true,
+    "sort_records_by": "example_id",
+    "torch_deterministic_algorithms": true
+  },
+  "runtime": {
+    "cuda_build": "12.6",
+    "dependency_versions": {
+      "numpy": "2.2.6",
+      "safetensors": "0.8.0",
+      "scikit-learn": "1.9.1",
+      "tokenizers": "0.22.2",
+      "torch": "2.9.1+cu126",
+      "transformers": "4.57.1"
+    },
+    "require_separate_validated_environment": true,
+    "target_gpu": "NVIDIA T4",
+    "target_python": "3.12",
+    "validation_status": "verified"
+  },
+  "tokenizer": {
+    "add_special_tokens": true,
+    "identifier": "FacebookAI/roberta-base",
+    "max_length": 256,
+    "padding": "longest_in_batch",
+    "padding_side": "right",
+    "require_nonempty_target_tokens": true,
+    "retain_all_examples": true,
+    "revision": "e2da8e2f811d1448a5b465c236feacd80ffbac7b",
+    "revision_status": "verified",
+    "truncation": false,
+    "truncation_side": "right",
+    "trust_remote_code": false,
+    "use_fast": true
+  },
+  "training": {
+    "class_weights": null,
+    "drop_last": false,
+    "effective_batch_size": 32,
+    "epochs": 3,
+    "fit_partition": "train",
+    "flush_partial_accumulation_at_epoch_end": true,
+    "gradient_accumulation_steps": 4,
+    "gradient_checkpointing": false,
+    "gradient_clipping_max_norm": 1.0,
+    "gradient_scaling": true,
+    "hyperparameter_search": null,
+    "loss": "cross_entropy",
+    "microbatch_size": 8,
+    "optimizer": {
+      "betas": [
+        0.9,
+        0.999
+      ],
+      "epsilon": 1e-08,
+      "learning_rate": 2e-05,
+      "name": "AdamW",
+      "weight_decay": 0.01,
+      "weight_decay_exclusions": [
+        "bias",
+        "LayerNorm.weight"
+      ]
+    },
+    "precision": "fp16",
+    "scheduler": {
+      "name": "linear",
+      "warmup_ratio": 0.1,
+      "warmup_steps_rounding": "ceil"
+    },
+    "shuffle": true
+  }
+}

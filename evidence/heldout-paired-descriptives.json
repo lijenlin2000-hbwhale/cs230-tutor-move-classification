@@ -1,0 +1,212 @@
+{
+  "paired_transitions": {
+    "E1-P minus E1": {
+      "42": {
+        "changed_both_wrong": 53,
+        "corrected": 158,
+        "disagreements": 378,
+        "new_errors": 167,
+        "unchanged": 2403
+      },
+      "43": {
+        "changed_both_wrong": 53,
+        "corrected": 132,
+        "disagreements": 333,
+        "new_errors": 148,
+        "unchanged": 2448
+      },
+      "44": {
+        "changed_both_wrong": 41,
+        "corrected": 127,
+        "disagreements": 325,
+        "new_errors": 157,
+        "unchanged": 2456
+      }
+    },
+    "E2 minus E1": {
+      "42": {
+        "changed_both_wrong": 52,
+        "corrected": 144,
+        "disagreements": 313,
+        "new_errors": 117,
+        "unchanged": 2468
+      },
+      "43": {
+        "changed_both_wrong": 50,
+        "corrected": 158,
+        "disagreements": 353,
+        "new_errors": 145,
+        "unchanged": 2428
+      },
+      "44": {
+        "changed_both_wrong": 59,
+        "corrected": 162,
+        "disagreements": 390,
+        "new_errors": 169,
+        "unchanged": 2391
+      }
+    },
+    "E2 minus E2R-LM v2.1": {
+      "42": {
+        "changed_both_wrong": 49,
+        "corrected": 116,
+        "disagreements": 285,
+        "new_errors": 120,
+        "unchanged": 2496
+      },
+      "43": {
+        "changed_both_wrong": 46,
+        "corrected": 150,
+        "disagreements": 327,
+        "new_errors": 131,
+        "unchanged": 2454
+      },
+      "44": {
+        "changed_both_wrong": 49,
+        "corrected": 125,
+        "disagreements": 315,
+        "new_errors": 141,
+        "unchanged": 2466
+      }
+    },
+    "E3-k2 minus E2": {
+      "42": {
+        "changed_both_wrong": 58,
+        "corrected": 179,
+        "disagreements": 392,
+        "new_errors": 155,
+        "unchanged": 2389
+      },
+      "43": {
+        "changed_both_wrong": 49,
+        "corrected": 159,
+        "disagreements": 346,
+        "new_errors": 138,
+        "unchanged": 2435
+      },
+      "44": {
+        "changed_both_wrong": 48,
+        "corrected": 163,
+        "disagreements": 361,
+        "new_errors": 150,
+        "unchanged": 2420
+      }
+    },
+    "E3-k4 minus E3-k2": {
+      "42": {
+        "changed_both_wrong": 49,
+        "corrected": 135,
+        "disagreements": 347,
+        "new_errors": 163,
+        "unchanged": 2434
+      },
+      "43": {
+        "changed_both_wrong": 61,
+        "corrected": 164,
+        "disagreements": 402,
+        "new_errors": 177,
+        "unchanged": 2379
+      },
+      "44": {
+        "changed_both_wrong": 51,
+        "corrected": 148,
+        "disagreements": 354,
+        "new_errors": 155,
+        "unchanged": 2427
+      }
+    },
+    "E4 minus E3-k2": {
+      "42": {
+        "changed_both_wrong": 54,
+        "corrected": 158,
+        "disagreements": 391,
+        "new_errors": 179,
+        "unchanged": 2390
+      },
+      "43": {
+        "changed_both_wrong": 55,
+        "corrected": 160,
+        "disagreements": 418,
+        "new_errors": 203,
+        "unchanged": 2363
+      },
+      "44": {
+        "changed_both_wrong": 51,
+        "corrected": 151,
+        "disagreements": 341,
+        "new_errors": 139,
+        "unchanged": 2440
+      }
+    }
+  },
+  "primary_sensitivity": {
+    "E2 minus E2R-LM v2.1": {
+      "42": {
+        "C": {
+          "coverage": 0.8367493707299533,
+          "coverage_denominator": 2781,
+          "delta": -0.002564123389019568,
+          "macro_f1": {
+            "E2:42": 0.6114070853351087,
+            "E2R-LM v2.1:42": 0.6139712087241282
+          },
+          "n": 2327
+        },
+        "S": {
+          "coverage": 0.8360302049622438,
+          "coverage_denominator": 2781,
+          "delta": -0.0025655184648034624,
+          "macro_f1": {
+            "E2:42": 0.6120192864723841,
+            "E2R-LM v2.1:42": 0.6145848049371876
+          },
+          "n": 2325
+        }
+      },
+      "43": {
+        "C": {
+          "coverage": 0.8367493707299533,
+          "coverage_denominator": 2781,
+          "delta": -0.0034305455772492,
+          "macro_f1": {
+            "E2:43": 0.604999539221918,
+            "E2R-LM v2.1:43": 0.6084300847991672
+          },
+          "n": 2327
+        },
+        "S": {
+          "coverage": 0.8360302049622438,
+          "coverage_denominator": 2781,
+          "delta": -0.003433762876169366,
+          "macro_f1": {
+            "E2:43": 0.6056036917130727,
+            "E2R-LM v2.1:43": 0.6090374545892421
+          },
+          "n": 2325
+        }
+      },
+      "44": {
+        "C": {
+          "coverage": 0.8367493707299533,
+          "coverage_denominator": 2781,
+          "delta": -0.0077846363308451405,
+          "macro_f1": {
+            "E2:44": 0.6048214241098302,
+            "E2R-LM v2.1:44": 0.6126060604406753
+          },
+          "n": 2327
+        },
+        "S": {
+          "coverage": 0.8360302049622438,
+          "coverage_denominator": 2781,
+          "delta": -0.007795947942440651,
+          "macro_f1": {
+            "E2:44": 0.6054233415060277,
+            "E2R-LM v2.1:44": 0.6132192894484684
+          },
+          "n": 2325
+        }
+      }
+    }
+  }
+}

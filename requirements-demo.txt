@@ -1,0 +1,9 @@
+# Synthetic demonstration, Linux x86-64 / CPython 3.13.
+# Install the CPU wheel first as shown in the Makefile.
+torch==2.9.1+cpu
+transformers==4.57.1
+tokenizers==0.22.2
+scikit-learn==1.9.1
+scipy==1.18.1
+joblib==1.6.0
+threadpoolctl==3.7.0

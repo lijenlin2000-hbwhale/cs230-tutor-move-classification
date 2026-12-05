@@ -1,0 +1,403 @@
+{
+  "e0b-seed42": {
+    "e0a": {
+      "fit_partition": "train",
+      "strategy": "most_frequent",
+      "tie_break": "first_in_task_label_order"
+    },
+    "e0b": {
+      "classifier": "LogisticRegression",
+      "classifier_parameters": {
+        "C": 1.0,
+        "class_weight": null,
+        "max_iter": 1000,
+        "random_state": 42,
+        "solver": "lbfgs"
+      },
+      "fit_partition": "train",
+      "hyperparameter_search": null,
+      "selection_partition": "dev",
+      "vectorizer": "TfidfVectorizer",
+      "vectorizer_parameters": {
+        "analyzer": "word",
+        "lowercase": true,
+        "max_df": 1.0,
+        "min_df": 1,
+        "ngram_range": [
+          1,
+          1
+        ],
+        "sublinear_tf": false
+      }
+    }
+  },
+  "e1-l-seed42-level00": {
+    "probe": {
+      "all_fits_pass_before_dev_prediction": true,
+      "convergence": {
+        "automatic_retry": false,
+        "on_failure": "stop_before_dev_scoring_preserve_diagnostics_require_reviewed_amendment",
+        "reject_ConvergenceWarning": true,
+        "require_finite_parameters": true,
+        "require_n_iter_less_than": 2000
+      },
+      "fit_partition": "train",
+      "fresh_pipeline_per_level": true,
+      "hyperparameter_search": null,
+      "level_order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "library": "scikit-learn",
+      "library_version": "1.9.1",
+      "objective": "multinomial_logistic_loss",
+      "pipeline": [
+        {
+          "class": "StandardScaler",
+          "parameters": {
+            "copy": true,
+            "with_mean": true,
+            "with_std": true
+          }
+        },
+        {
+          "class": "LogisticRegression",
+          "parameters": {
+            "C": 1.0,
+            "class_weight": null,
+            "dual": false,
+            "fit_intercept": true,
+            "intercept_scaling": 1,
+            "l1_ratio": 0.0,
+            "max_iter": 2000,
+            "random_state": 42,
+            "solver": "lbfgs",
+            "tol": 0.0001,
+            "verbose": 0,
+            "warm_start": false
+          }
+        }
+      ],
+      "regularization": "L2 via l1_ratio=0.0; omit deprecated penalty argument",
+      "sample_weight": null
+    },
+    "representations": {
+      "cache_dtype": "float32",
+      "feature_dimension": 768,
+      "level_0": "embedding_module_output_after_LayerNorm_with_dropout_inactive",
+      "level_0_must_be_constant": true,
+      "levels": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "levels_1_to_12": "corresponding_transformer_block_output",
+      "pooling": "hidden_states[level][:,0,:]",
+      "probe_input_dtype": "float64",
+      "retain_constant_columns": true
+    }
+  },
+  "e1-p-seed42": {
+    "model": {
+      "architecture": "RobertaForSequenceClassification",
+      "fine_tune_encoder": true,
+      "identifier": "FacebookAI/roberta-base",
+      "revision": "e2da8e2f811d1448a5b465c236feacd80ffbac7b",
+      "revision_status": "verified",
+      "trust_remote_code": false
+    },
+    "training": {
+      "class_weights": null,
+      "drop_last": false,
+      "effective_batch_size": 32,
+      "epochs": 3,
+      "fit_partition": "train",
+      "flush_partial_accumulation_at_epoch_end": true,
+      "gradient_accumulation_steps": 4,
+      "gradient_checkpointing": false,
+      "gradient_clipping_max_norm": 1.0,
+      "gradient_scaling": true,
+      "hyperparameter_search": null,
+      "loss": "cross_entropy",
+      "microbatch_size": 8,
+      "optimizer": {
+        "betas": [
+          0.9,
+          0.999
+        ],
+        "epsilon": 1e-08,
+        "learning_rate": 2e-05,
+        "name": "AdamW",
+        "weight_decay": 0.01,
+        "weight_decay_exclusions": [
+          "bias",
+          "LayerNorm.weight"
+        ]
+      },
+      "precision": "fp16",
+      "scheduler": {
+        "name": "linear",
+        "warmup_ratio": 0.1,
+        "warmup_steps_rounding": "ceil"
+      },
+      "shuffle": true
+    }
+  },
+  "e1-seed42": {
+    "input": {
+      "additional_normalization": null,
+      "allow_future_turns": false,
+      "allow_label_metadata": false,
+      "allow_learner_context": false,
+      "allow_problem_or_solution_fields": false,
+      "fields": [
+        "tutor_text"
+      ],
+      "reject_annotation_markup": true,
+      "retain_missing_learner_context_examples": true,
+      "source": "cleaned_target_tutor_utterance"
+    },
+    "model": {
+      "architecture": "RobertaForSequenceClassification",
+      "fine_tune_encoder": true,
+      "identifier": "FacebookAI/roberta-base",
+      "revision": "e2da8e2f811d1448a5b465c236feacd80ffbac7b",
+      "revision_status": "verified",
+      "trust_remote_code": false
+    },
+    "training": {
+      "class_weights": null,
+      "drop_last": false,
+      "effective_batch_size": 32,
+      "epochs": 3,
+      "fit_partition": "train",
+      "flush_partial_accumulation_at_epoch_end": true,
+      "gradient_accumulation_steps": 4,
+      "gradient_checkpointing": false,
+      "gradient_clipping_max_norm": 1.0,
+      "gradient_scaling": true,
+      "hyperparameter_search": null,
+      "loss": "cross_entropy",
+      "microbatch_size": 8,
+      "optimizer": {
+        "betas": [
+          0.9,
+          0.999
+        ],
+        "epsilon": 1e-08,
+        "learning_rate": 2e-05,
+        "name": "AdamW",
+        "weight_decay": 0.01,
+        "weight_decay_exclusions": [
+          "bias",
+          "LayerNorm.weight"
+        ]
+      },
+      "precision": "fp16",
+      "scheduler": {
+        "name": "linear",
+        "warmup_ratio": 0.1,
+        "warmup_steps_rounding": "ceil"
+      },
+      "shuffle": true
+    }
+  },
+  "e2-seed42": {
+    "context": {
+      "allow_intervening_tutor_turns": true,
+      "missing_serialization": "exact_e1_tutor_only",
+      "missing_text": "",
+      "policy": "most-recent-nonempty-prior-learner-v1",
+      "same_dialogue_only": true,
+      "strictly_prior": true
+    },
+    "serialization": {
+      "allow_zero_learner_budget": true,
+      "automatic_pair_truncation": false,
+      "format": "native_roberta_pair",
+      "learner_retention": "suffix",
+      "max_length": 256,
+      "new_tokens": false,
+      "order": [
+        "learner",
+        "tutor"
+      ],
+      "pair_special_tokens": 4,
+      "pair_template": "<s> learner </s></s> tutor </s>",
+      "pooling": "unchanged_first_token",
+      "single_special_tokens": 2,
+      "target_mask": "metadata_only_tutor_content_excluding_wrappers_and_padding",
+      "token_type_ids": false,
+      "tutor_priority": true,
+      "tutor_retention": "prefix"
+    }
+  },
+  "e2r-lm-v21-seed42": {
+    "model": {
+      "architecture": "RobertaForSequenceClassification",
+      "fine_tune_encoder": true,
+      "identifier": "FacebookAI/roberta-base",
+      "revision": "e2da8e2f811d1448a5b465c236feacd80ffbac7b",
+      "revision_status": "verified",
+      "trust_remote_code": false
+    },
+    "training": {
+      "class_weights": null,
+      "drop_last": false,
+      "effective_batch_size": 32,
+      "epochs": 3,
+      "fit_partition": "train",
+      "flush_partial_accumulation_at_epoch_end": true,
+      "gradient_accumulation_steps": 4,
+      "gradient_checkpointing": false,
+      "gradient_clipping_max_norm": 1.0,
+      "gradient_scaling": true,
+      "hyperparameter_search": null,
+      "loss": "cross_entropy",
+      "microbatch_size": 8,
+      "optimizer": {
+        "betas": [
+          0.9,
+          0.999
+        ],
+        "epsilon": 1e-08,
+        "learning_rate": 2e-05,
+        "name": "AdamW",
+        "weight_decay": 0.01,
+        "weight_decay_exclusions": [
+          "bias",
+          "LayerNorm.weight"
+        ]
+      },
+      "precision": "fp16",
+      "scheduler": {
+        "name": "linear",
+        "warmup_ratio": 0.1,
+        "warmup_steps_rounding": "ceil"
+      },
+      "shuffle": true
+    }
+  },
+  "e3-k2-seed42": {
+    "history": {
+      "empty_existing_predecessor": "preserve selected role and position; zero body tokens",
+      "maximum_preceding_turns": 2,
+      "missing_index_or_unknown_role": "fail, never silently repair or drop target",
+      "missing_predecessors": "use only existing positions: h=0,1,2; retain every target; no placeholders, backfill or other dialogue",
+      "search_for_latest_learner": false,
+      "selection": "original chronological indices range(max(0,t-2),t); same dialogue; before target t",
+      "skip_empty_turns": false,
+      "skip_same_role_turns": false
+    },
+    "serialization": {
+      "component_tokenization": "encode clean body and role marker separately with saved fast RoBERTa-base tokenizer, add_special_tokens=False, truncation=False, padding=False, add_prefix_space=False",
+      "flat_template": "[0] + segment_0 + [2,2] + ... + segment_h + [2]",
+      "flat_templates_by_history_count": {
+        "0": "[0] + S_t + [2]",
+        "1": "[0] + S_(t-1) + [2,2] + S_t + [2]",
+        "2": "[0] + S_(t-2) + [2,2] + S_(t-1) + [2,2] + S_t + [2]"
+      },
+      "h0_behavior": "[0]+Tutor_marker_ids+target_body_ids+[2]; differs from unmarked E1/E2 fallback",
+      "model_forward_fields": [
+        "input_ids",
+        "attention_mask"
+      ],
+      "pooling": "unchanged native RoBERTa first token and classification head",
+      "role_marker_vocabulary": "ordinary existing BPE tokens; no registered tokens or resized embeddings",
+      "role_markers": {
+        "learner": "Learner:",
+        "teacher": "Tutor:"
+      },
+      "segment": "role_marker_ids concatenated with retained clean_body_ids; no whole-string retokenization",
+      "segment_order": "chronological predecessors then target",
+      "special_overhead": "2*(h+1)",
+      "target_always_has_role_marker": true,
+      "target_token_mask": "retained target body only; exclude roles/history/specials/padding; audit only",
+      "token_type_ids": false
+    },
+    "token_budget": {
+      "automatic_truncation": false,
+      "content_capacity": "256-fixed_overhead; fail if less than one",
+      "fixed_overhead": "2*(h+1) + sum(len(role_marker_ids) for all h+1 segments)",
+      "history_priority": "allocate remaining tokens to t-1 suffix, then t-2 suffix; serialize chronologically",
+      "max_length_including_all_roles_and_specials": 256,
+      "native_marker_IDs_lengths_and_encoded_digests": "pending separately authorized authenticated tokenizer/isolated-input audit; deterministic derivatives of the approved scientific contract, sealed before training or E3 dev scores, not tunable choices",
+      "padding": "right; longest sequence in each batch; mask padding zero",
+      "target_priority": "retain target prefix min(target_body_length,content_capacity)",
+      "zero_budget_history": "keep selected segment role marker and record zero retained body; no dropping selected positions or backfill"
+    }
+  },
+  "e3-k4-seed42": {
+    "history": {
+      "empty_existing_predecessor": "retain k2 as frozen; an older empty turn requires room for its complete wrapper and contributes zero body tokens",
+      "maximum_preceding_turns": 4,
+      "missing_index_or_unknown_role": "fail, never silently repair or drop target",
+      "missing_predecessors": "use existing positions only; omit older segments when they cannot fit; retain all targets",
+      "search_for_latest_learner": false,
+      "selection": "preserve frozen k2; consider t-3 then t-4 within the same chronological dialogue",
+      "skip_empty_turns": false,
+      "skip_same_role_turns": false
+    },
+    "token_budget": {
+      "automatic_truncation": false,
+      "k2_preservation": "copy input_ids[1:] and target_token_mask[1:] exactly at the new offset; keep the initial BOS",
+      "max_length_including_all_roles_and_specials": 256,
+      "older_body_rule": "use the longest suffix that fits after the wrapper; require at least one body token for a nonempty turn; preserve existing empty turn when its wrapper fits",
+      "older_priority": "allocate to original t-3 then t-4 using 256 minus the k2 encoded length",
+      "older_wrapper_cost": "independently tokenized role marker plus [2,2]",
+      "padding": "right; longest sequence per batch; attention zero for padding",
+      "stop": "stop at the first older turn whose wrapper and required body minimum do not fit; no skip or backfill beyond four positions"
+    }
+  },
+  "e4-seed42": {
+    "classifier": {
+      "activation": null,
+      "bias": true,
+      "dropout": 0.0,
+      "initialization": "torch_2.9.1_Linear_default",
+      "input_size": 256,
+      "output_size": 4
+    },
+    "encoder": {
+      "add_pooling_layer": false,
+      "architecture": "RobertaModel",
+      "fine_tune_encoder": true,
+      "identifier": "FacebookAI/roberta-base",
+      "revision": "e2da8e2f811d1448a5b465c236feacd80ffbac7b",
+      "revision_status": "verified",
+      "trust_remote_code": false
+    },
+    "gru": {
+      "batch_first": true,
+      "bias": true,
+      "bidirectional": false,
+      "dropout": 0.0,
+      "hidden_size": 256,
+      "initial_hidden": "zeros_per_target",
+      "initialization": "torch_2.9.1_default_uniform_plus_minus_1_sqrt_hidden",
+      "input_size": 768,
+      "num_layers": 1
+    }
+  }
+}

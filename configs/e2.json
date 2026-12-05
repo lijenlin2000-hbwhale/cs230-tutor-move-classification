@@ -1,0 +1,269 @@
+{
+  "experiment": "E2",
+  "protocol_version": "e2-nearest-learner-tutor-pair-v1",
+  "status": "frozen_preparation_implemented_training_blocked_pending_review_and_native_preflight",
+  "dataset": {
+    "canonical_config": "configs/dataset_v1.json",
+    "dataset_version": "1.0",
+    "source_revision": "b06c020a0a1f57a87577fec33e657b63e7eb476e",
+    "manifest": "data/splits/mathdial_v1/manifest.json",
+    "manifest_sha256": "088a2101062f290045a4a1d882b091f5fba6e2ef3fc18e0569f5d17df692f2a8",
+    "frozen_split_sha256": "b4b8cdc6def44912704d3b88820df965e20c74e2ddb648f4fec82416eb179e59",
+    "eligible_ids_sha256": "498fc08526ea1a780623b8ef52ac9e7a761e3c0b74635e8346c282024c06a6ca",
+    "expected_counts": {
+      "train": 12971,
+      "dev": 2780
+    },
+    "view": "E2",
+    "parity_reference_view": "E1"
+  },
+  "task": {
+    "type": "single_label_classification",
+    "num_labels": 4,
+    "labels": [
+      "focus",
+      "probing",
+      "telling",
+      "generic"
+    ],
+    "label_to_id": {
+      "focus": 0,
+      "probing": 1,
+      "telling": 2,
+      "generic": 3
+    },
+    "id_to_label": {
+      "0": "focus",
+      "1": "probing",
+      "2": "telling",
+      "3": "generic"
+    }
+  },
+  "model": {
+    "identifier": "FacebookAI/roberta-base",
+    "revision": "e2da8e2f811d1448a5b465c236feacd80ffbac7b",
+    "revision_status": "verified",
+    "architecture": "RobertaForSequenceClassification",
+    "trust_remote_code": false,
+    "fine_tune_encoder": true
+  },
+  "tokenizer": {
+    "identifier": "FacebookAI/roberta-base",
+    "revision": "e2da8e2f811d1448a5b465c236feacd80ffbac7b",
+    "revision_status": "verified",
+    "use_fast": true,
+    "trust_remote_code": false,
+    "add_special_tokens": true,
+    "max_length": 256,
+    "truncation": false,
+    "truncation_side": "right",
+    "padding": "longest_in_batch",
+    "padding_side": "right",
+    "retain_all_examples": true,
+    "require_nonempty_target_tokens": true
+  },
+  "input": {
+    "fields": [
+      "learner_text",
+      "tutor_text"
+    ],
+    "source": "canonical_clean_turns",
+    "additional_normalization": null,
+    "allow_future_turns": false,
+    "allow_label_metadata": false,
+    "allow_problem_or_solution_fields": false,
+    "reject_annotation_markup": true,
+    "retain_missing_learner_context_examples": true
+  },
+  "training": {
+    "class_weights": null,
+    "drop_last": false,
+    "effective_batch_size": 32,
+    "epochs": 3,
+    "fit_partition": "train",
+    "flush_partial_accumulation_at_epoch_end": true,
+    "gradient_accumulation_steps": 4,
+    "gradient_checkpointing": false,
+    "gradient_clipping_max_norm": 1.0,
+    "gradient_scaling": true,
+    "hyperparameter_search": null,
+    "loss": "cross_entropy",
+    "microbatch_size": 8,
+    "optimizer": {
+      "betas": [
+        0.9,
+        0.999
+      ],
+      "epsilon": 1e-08,
+      "learning_rate": 2e-05,
+      "name": "AdamW",
+      "weight_decay": 0.01,
+      "weight_decay_exclusions": [
+        "bias",
+        "LayerNorm.weight"
+      ]
+    },
+    "precision": "fp16",
+    "scheduler": {
+      "name": "linear",
+      "warmup_ratio": 0.1,
+      "warmup_steps_rounding": "ceil"
+    },
+    "shuffle": true
+  },
+  "evaluation": {
+    "partition": "dev",
+    "batch_size": 8,
+    "frequency": "each_epoch",
+    "require_complete_population": true,
+    "evaluator": "tutoring_context.evaluation.evaluate_dev",
+    "primary_metric": "macro_f1",
+    "label_order": [
+      "focus",
+      "probing",
+      "telling",
+      "generic"
+    ],
+    "zero_division": 0,
+    "additional_metrics": [
+      "accuracy",
+      "per_class_precision",
+      "per_class_recall",
+      "per_class_f1",
+      "support",
+      "confusion_matrix"
+    ],
+    "checkpoint_selection": {
+      "metric": "macro_f1",
+      "direction": "maximize",
+      "tie_break": "earliest_epoch"
+    },
+    "early_stopping": false,
+    "research_test_allowed": false,
+    "test_policy": "sealed_during_milestone; separate final-evaluation authorization required"
+  },
+  "reproducibility": {
+    "seed": 42,
+    "seed_python": true,
+    "seed_numpy": true,
+    "seed_torch_cpu_and_cuda": true,
+    "python_hash_seed": 42,
+    "seed_dataloader_generator_and_workers": true,
+    "dataloader_workers": 0,
+    "sort_records_by": "example_id",
+    "cudnn_benchmark": false,
+    "cudnn_deterministic": true,
+    "torch_deterministic_algorithms": true,
+    "deterministic_algorithms_warn_only": false,
+    "cublas_workspace_config": ":4096:8",
+    "cross_environment_bitwise_reproducibility_guaranteed": false
+  },
+  "runtime": {
+    "cuda_build": "12.6",
+    "dependency_versions": {
+      "numpy": "2.2.6",
+      "safetensors": "0.8.0",
+      "scikit-learn": "1.9.1",
+      "tokenizers": "0.22.2",
+      "torch": "2.9.1+cu126",
+      "transformers": "4.57.1"
+    },
+    "require_separate_validated_environment": true,
+    "target_gpu": "NVIDIA T4",
+    "target_python": "3.12",
+    "validation_status": "verified"
+  },
+  "execution_requirements": {
+    "revision_guard": "tutoring_context.e1_data.require_pretrained_pins",
+    "require_externally_verified_full_commit_revisions": true,
+    "require_matching_model_tokenizer_revision": true,
+    "require_pinned_runtime_versions": true,
+    "training_runner_implemented": true,
+    "native_tokenizer_smoke_completed": false,
+    "real_data_execution_allowed": false
+  },
+  "artifacts": {
+    "directory": "runs/e2-mathdial-v1-seed42-dev",
+    "overwrite": false,
+    "save": [
+      "run_config",
+      "resolved_parameters",
+      "train_ids",
+      "dev_ids",
+      "epoch_metrics",
+      "training_and_validation_losses",
+      "selected_model_encoder_and_head",
+      "tokenizer",
+      "dev_predictions",
+      "canonical_order_logits",
+      "optimizer_scheduler_scaler_and_rng_state"
+    ],
+    "record": [
+      "git_commit_and_dirty_state",
+      "implementation_hashes",
+      "environment_versions",
+      "gpu_driver_and_cuda",
+      "source_and_artifact_checksums",
+      "frozen_assignment_hash",
+      "pretrained_commit_revisions_and_file_hashes",
+      "truncation_statistics",
+      "target_token_span_reconstruction_rules",
+      "warnings_and_deviations",
+      "learner_tutor_token_budget_audit",
+      "context_reference_and_nonadjacency"
+    ]
+  },
+  "context": {
+    "policy": "most-recent-nonempty-prior-learner-v1",
+    "same_dialogue_only": true,
+    "strictly_prior": true,
+    "allow_intervening_tutor_turns": true,
+    "missing_text": "",
+    "missing_serialization": "exact_e1_tutor_only"
+  },
+  "serialization": {
+    "format": "native_roberta_pair",
+    "order": [
+      "learner",
+      "tutor"
+    ],
+    "pair_template": "<s> learner </s></s> tutor </s>",
+    "pair_special_tokens": 4,
+    "single_special_tokens": 2,
+    "max_length": 256,
+    "automatic_pair_truncation": false,
+    "tutor_retention": "prefix",
+    "learner_retention": "suffix",
+    "tutor_priority": true,
+    "allow_zero_learner_budget": true,
+    "new_tokens": false,
+    "token_type_ids": false,
+    "pooling": "unchanged_first_token",
+    "target_mask": "metadata_only_tutor_content_excluding_wrappers_and_padding"
+  },
+  "initialization": {
+    "source": "original_pretrained_base",
+    "allow_e1_finetuned_weights": false,
+    "classification_head": "native_roberta_sequence_classification"
+  },
+  "provenance": {
+    "e1_implementation_commit": "524dd7312ad06820887935ae8193373afd010e42",
+    "e1_execution_config_sha256": "83eec57a5d0ef26cb3989879bd6ff1ad4a8d3b5feec91e8206694aaaff1f4bd6",
+    "e1_audit_summary": "docs/e1_audit_summary.json",
+    "e1_audit_summary_sha256": "e8dd3b35a47be7598c97e792a523cc49a2e5adf03d3e01340032a9888757b9e4",
+    "e1_config_sha256": "ade028cb5ea15459ca30a1f9de72cf9ab367b3be092c189a79ddeefb48c150bf",
+    "runtime_observation": "verified_E1_execution_not_a_fresh_E2_runtime_check"
+  },
+  "data_access": {
+    "mode": "frozen_combined_integrity_then_train_dev_projection",
+    "mixed_partition_loader_allowed": true,
+    "real_data_source": "tutoring_context.dataset.load_dataset",
+    "real_data_status": "implemented_pending_independent_review_and_real_validation",
+    "policy_decision_date": "2026-11-12",
+    "e1_reference_format": "saved_regular_files_with_audit_member_sha256"
+  },
+  "expected_context": {
+    "train": {"available": 10823, "missing": 2148, "nonadjacent": 222},
+    "dev": {"available": 2328, "missing": 452, "nonadjacent": 41}
+  }
+}

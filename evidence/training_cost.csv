@@ -1,0 +1,22 @@
+run_id,condition,seed,seconds,peak_allocated_bytes,peak_reserved_bytes,gpu,planned_windows,successful_updates,amp_skips,measurement_scope,model_bytes,training_state_bytes
+e1-seed42,E1,42,406.87420087199985,3070776320,,Tesla T4,1218,1215,3,"Flat encoder loop, native recorded runtime and max allocated memory",498618976,997375226
+e1-seed43,E1,43,414.30719839699987,3069334528,3409969152,Tesla T4,1218,1215,3,"Flat encoder loop, native recorded runtime and max allocated memory",498618976,997375226
+e1-seed44,E1,44,413.36254087,3070014464,3407872000,Tesla T4,1218,1215,3,"Flat encoder loop, native recorded runtime and max allocated memory",498618976,997375226
+e2-seed42,E2,42,443.31186785399996,3168845824,,Tesla T4,1218,1215,3,"Flat encoder loop, native recorded runtime and max allocated memory",498618976,997375226
+e2-seed43,E2,43,445.69889082200007,3343445504,3613392896,Tesla T4,1218,1215,3,"Flat encoder loop, native recorded runtime and max allocated memory",498618976,997375226
+e2-seed44,E2,44,446.3047254189996,3351727616,3605004288,Tesla T4,1218,1214,4,"Flat encoder loop, native recorded runtime and max allocated memory",498618976,997375226
+e2r-lm-v21-seed42,E2R-LM v2.1,42,450.0613722220005,3330543104,,Tesla T4,1218,1214,4,"Flat encoder loop, native recorded runtime and max allocated memory",498618976,997375226
+e2r-lm-v21-seed43,E2R-LM v2.1,43,448.26560666000023,3342235136,3613392896,Tesla T4,1218,1215,3,"Flat encoder loop, native recorded runtime and max allocated memory",498618976,997375226
+e2r-lm-v21-seed44,E2R-LM v2.1,44,448.41372421399956,3342583296,3649044480,Tesla T4,1218,1214,4,"Flat encoder loop, native recorded runtime and max allocated memory",498618976,997375226
+e3-k2-seed42,E3-k2,42,473.704832464,3179510272,,Tesla T4,1218,1215,3,"Flat encoder loop, native recorded runtime and max allocated memory",498618976,997375226
+e3-k2-seed43,E3-k2,43,477.8078801219999,3339808256,3653238784,Tesla T4,1218,1215,3,"Flat encoder loop, native recorded runtime and max allocated memory",498618976,997375226
+e3-k2-seed44,E3-k2,44,477.1330353479998,3362143744,3621781504,Tesla T4,1218,1214,4,"Flat encoder loop, native recorded runtime and max allocated memory",498618976,997375226
+e4-seed42,E4,42,632.143801831,4458460160,5041553408,Tesla T4,1218,1217,1,E4 training/selection launcher. Seed 42 and replication launcher boundaries differ from flat E1-family.,499400384,998939608
+e4-seed43,E4,43,637.2672017860014,4433789440,5215617024,Tesla T4,1218,1216,2,E4 training/selection launcher. Seed 42 and replication launcher boundaries differ from flat E1-family.,499400384,998939544
+e4-seed44,E4,44,638.5960585129997,4407581696,5056233472,Tesla T4,1218,1215,3,E4 training/selection launcher. Seed 42 and replication launcher boundaries differ from flat E1-family.,499400384,998939544
+e3-k4-seed42,E3-k4,42,580.8443992930002,3185877504,,Tesla T4,1218,1216,2,"Flat encoder loop, native recorded runtime and max allocated memory",498618976,997375226
+e3-k4-seed43,E3-k4,43,583.3645117609994,3193372672,,Tesla T4,1218,1214,4,"Flat encoder loop, native recorded runtime and max allocated memory",498618976,997375226
+e3-k4-seed44,E3-k4,44,583.189504772,3181015040,,Tesla T4,1218,1215,3,"Flat encoder loop, native recorded runtime and max allocated memory",498618976,997375226
+e1-p-seed42,E1-P,42,239.0541947480001,1163330560,,Tesla T4,1218,1218,0,"E1 loop, native recorded runtime and max allocated memory",498618976,231633903
+e1-p-seed43,E1-P,43,239.6136988169992,1163781120,,Tesla T4,1218,1217,1,"E1 loop, native recorded runtime and max allocated memory",498618976,231633903
+e1-p-seed44,E1-P,44,238.87375235300078,1163330560,,Tesla T4,1218,1217,1,"E1 loop, native recorded runtime and max allocated memory",498618976,231633903

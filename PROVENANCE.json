@@ -1,0 +1,273 @@
+{
+  "anchors": {
+    "execution_inventory": "f0d98131b26830804c2ba2cd2890e1c688d3fec1e3f0ec0974711434a0e6d8f0",
+    "portable_inventory": "24147fa2f3a50206b136f86335ae390f718048762d6092d94f137f9b4c524bc3",
+    "portable_zip": "2e829399a0d29260efe9cf52e959598289f7338f30ed21694e7c4d8b8f2788c1",
+    "prediction_commitment": "47b4792b3507759697cf6d02f8f10dea7abccb04938f4ae9ddf2e5852891b2d9",
+    "signed_inventory": "1acb406fb30248677406c27ace5586fbf14ccfa201728fd4317f7c3d7615a835"
+  },
+  "files": {
+    "configs/e0.json": {
+      "authority": "G11 historical configuration digest for E0b seed 42",
+      "original": "configs/e0.json",
+      "selection": "byte copy",
+      "sha256": "3672c89ffdd775f547563452ac1128ec29d677795f9abd45ffad982fd892d8b1",
+      "source_sha256": "3672c89ffdd775f547563452ac1128ec29d677795f9abd45ffad982fd892d8b1"
+    },
+    "configs/e2.json": {
+      "authority": "G11 historical configuration digest for E2 seed 42",
+      "original": "configs/e2.json",
+      "selection": "byte copy",
+      "sha256": "bdbf577a1ee2a8453393730541936794f5b4c390133ae9c4e7ba3f2970ddd805",
+      "source_sha256": "bdbf577a1ee2a8453393730541936794f5b4c390133ae9c4e7ba3f2970ddd805"
+    },
+    "configs/e2r_lm_v21_training.json": {
+      "authority": "G11 historical configuration digest for E2R-LM v2.1 seed 42",
+      "original": "configs/e2r_lm_v21_training.json",
+      "selection": "byte copy",
+      "sha256": "7be1e851be62400d90b20415ae6106a4da0737cb0aeb448bcbd511b7252a67ab",
+      "source_sha256": "7be1e851be62400d90b20415ae6106a4da0737cb0aeb448bcbd511b7252a67ab"
+    },
+    "configs/e3_k2.json": {
+      "authority": "G11 historical configuration digest for E3-k2 seed 42",
+      "original": "configs/e3_k2.json",
+      "selection": "byte copy",
+      "sha256": "371018a03be2383d8e8d597e16b1210166632be17765bd1344a158610508c430",
+      "source_sha256": "371018a03be2383d8e8d597e16b1210166632be17765bd1344a158610508c430"
+    },
+    "configs/scientific-settings.json": {
+      "authority": "portable_inventory",
+      "original": "outputs/g11-independent-analysis-v1/methodology/historical_configurations.json",
+      "selection": "Scientific field projection from named historical configuration records. Per-seed identities are in model_identities.csv.",
+      "sha256": "26d898f6293a5c0bbb052c590b1f79a5b26d2bb86cbc351d9a18a60308082bda",
+      "source_sha256": "6fb16522cdfeb55ddba2375cb2ca5cd2fc2c74f74548a48b16e8f39e5e6fa476"
+    },
+    "evidence/cells.csv": {
+      "authority": "portable_inventory",
+      "original": "outputs/g11-independent-analysis-v1/EXPERIMENT_INDEX.csv",
+      "selection": "All 59 run identities and results. Omit source prediction file fingerprints.",
+      "sha256": "1d00608aa369f40edc398293a024c8a324616752c3a676cc2197e769a0a3ecfa",
+      "source_sha256": "f0246e75b0981b0b8b425fa388016cb4f10e85274f9481d4e7b91a5567b30473"
+    },
+    "evidence/contrasts.csv": {
+      "authority": "portable_inventory",
+      "original": "outputs/g11-independent-analysis-v1/results/heldout/contrasts.csv",
+      "selection": "byte copy",
+      "sha256": "eaf3355b37e4bbbde8efbf8e5af9e706563357ecd0e33ad5a7d175a4344c47d2",
+      "source_sha256": "eaf3355b37e4bbbde8efbf8e5af9e706563357ecd0e33ad5a7d175a4344c47d2"
+    },
+    "evidence/design.json": {
+      "authority": "signed_inventory",
+      "original": "outputs/g11-e-final-v2/PROTOCOL.md",
+      "selection": "Population and shared bootstrap count from final retry protocol.",
+      "sha256": "4a370428ab35b7766ed487c8b9593635e2510bdf0e6ac5e2265116aca4640d3a",
+      "source_sha256": "2771e1f1d201bca06b30557c64b2f58ffd81a80560da8e450f17c5ebfd652583"
+    },
+    "evidence/development.json": {
+      "authority": "portable_inventory",
+      "original": "outputs/g11-independent-analysis-v1/results/development/per_run.json",
+      "selection": "byte copy",
+      "sha256": "cab5023ff37e7c3b8bd17b729320b336ecb9ccdeaa79601d2605f1f015ab6820",
+      "source_sha256": "cab5023ff37e7c3b8bd17b729320b336ecb9ccdeaa79601d2605f1f015ab6820"
+    },
+    "evidence/heldout-paired-descriptives.json": {
+      "authority": "portable_inventory",
+      "original": "outputs/g11-independent-analysis-v1/results/heldout/aggregate-results.json",
+      "selection": "All six directed comparisons \u00d7 three seeds: saved transition counts. Primary only: saved C/S n, coverage, arm macro-F1 and signed delta; explicit common coverage denominator.",
+      "sha256": "d0e90960f4cc18cc099a7b5d49694f3e5bed09e7119e3ac2be1204e26d738afa",
+      "source_sha256": "6a1279e5028316bb9e974913a5fa21b51b3dd4a7dd8399b2e41fc33293ed5099"
+    },
+    "evidence/heldout.json": {
+      "authority": "portable_inventory",
+      "original": "outputs/g11-independent-analysis-v1/results/heldout/aggregate-results.json",
+      "selection": "Cells, families, signed paired summaries and intervals, and pre-outcome donor acceptance counts and rates. Omit transitions, subgroup detail and gap histogram.",
+      "sha256": "fdef2edc090dd00feaef959cea4e193a9da2f3ef2558b11d06fdc83c919c75d5",
+      "source_sha256": "6a1279e5028316bb9e974913a5fa21b51b3dd4a7dd8399b2e41fc33293ed5099"
+    },
+    "evidence/model_identities.csv": {
+      "authority": "portable_inventory",
+      "original": "outputs/g11-independent-analysis-v1/methodology/model_identities.csv",
+      "selection": "byte copy",
+      "sha256": "c1430bd9792c9cc1932ae5bbb585ccc93bfc75e5e1a5dd466817adc981782dec",
+      "source_sha256": "c1430bd9792c9cc1932ae5bbb585ccc93bfc75e5e1a5dd466817adc981782dec"
+    },
+    "evidence/probe_metrics.csv": {
+      "authority": "portable_inventory",
+      "original": "outputs/g11-independent-analysis-v1/results/development/e1_l/metrics.csv",
+      "selection": "byte copy",
+      "sha256": "322f8e31a83399ac5373dbfa403eeadf7e8870704d9918e96ff3d91574a4b66b",
+      "source_sha256": "322f8e31a83399ac5373dbfa403eeadf7e8870704d9918e96ff3d91574a4b66b"
+    },
+    "evidence/training_cost.csv": {
+      "authority": "portable_inventory",
+      "original": "outputs/g11-independent-analysis-v1/operations/historical_training_cost.csv",
+      "selection": "byte copy",
+      "sha256": "29bd667ff709a51792be783c74d4d6ed48b257b6c52f6082faca01f34527d477",
+      "source_sha256": "29bd667ff709a51792be783c74d4d6ed48b257b6c52f6082faca01f34527d477"
+    },
+    "science/heldout/g11_inputs.py": {
+      "authority": "signed_inventory",
+      "original": "outputs/g11-e-final-v2/tutoring_context/g11_inputs.py",
+      "selection": "byte copy",
+      "sha256": "e1fe14a9fab456597f554d357bf03eb87b3efa67ec547b972054bf23bcfce2bd",
+      "source_sha256": "e1fe14a9fab456597f554d357bf03eb87b3efa67ec547b972054bf23bcfce2bd"
+    },
+    "science/heldout/g11_predict.py": {
+      "authority": "signed_inventory",
+      "original": "outputs/g11-e-final-v2/tutoring_context/g11_predict.py",
+      "selection": "byte copy",
+      "sha256": "982a36367f757809325c4a86ee1b0ff9e00606725fec975dce736118458fd9e6",
+      "source_sha256": "982a36367f757809325c4a86ee1b0ff9e00606725fec975dce736118458fd9e6"
+    },
+    "science/heldout/g11_score.py": {
+      "authority": "signed_inventory",
+      "original": "outputs/g11-e-final-v2/tutoring_context/g11_score.py",
+      "selection": "byte copy",
+      "sha256": "1cb759cea670dd4c429bbe56bf47b40dd5cc1d41aa367744a8befff39ed2603a",
+      "source_sha256": "1cb759cea670dd4c429bbe56bf47b40dd5cc1d41aa367744a8befff39ed2603a"
+    },
+    "science/heldout/g11_verify.py": {
+      "authority": "signed_inventory",
+      "original": "outputs/g11-e-final-v2/tutoring_context/g11_verify.py",
+      "selection": "byte copy",
+      "sha256": "f8ab8aea4b332e9a4a471c8996a822989cb14361ad1cc450add4380553a3d9b6",
+      "source_sha256": "f8ab8aea4b332e9a4a471c8996a822989cb14361ad1cc450add4380553a3d9b6"
+    },
+    "science/protocol-extract.md": {
+      "authority": "signed_inventory",
+      "original": "outputs/g11-e-final-v2/PROTOCOL.md",
+      "selection": "Contiguous verbatim population, input, commitment, scoring and release sections.",
+      "sha256": "645c962eea4c4ca0affeeb15025046fa7be74a8f8b6bc99234c4cd255a1349f3",
+      "source_sha256": "2771e1f1d201bca06b30557c64b2f58ffd81a80560da8e450f17c5ebfd652583"
+    },
+    "science/snapshots/6af83ec/src/tutoring_context/__init__.py": {
+      "authority": "git 6af83ec18f6777519597f948effd497a80618e85",
+      "original": "src/tutoring_context/__init__.py",
+      "selection": "Exact source bytes; freeze and E0b implementation records",
+      "sha256": "6d28db31366c042a6fb7a02e0c9fd08788c6355229b9bcb23677f6ee2c32ec35",
+      "source_sha256": "6d28db31366c042a6fb7a02e0c9fd08788c6355229b9bcb23677f6ee2c32ec35"
+    },
+    "science/snapshots/6af83ec/src/tutoring_context/canonical.py": {
+      "authority": "git 6af83ec18f6777519597f948effd497a80618e85",
+      "original": "src/tutoring_context/canonical.py",
+      "selection": "Exact source bytes; freeze and E0b implementation records",
+      "sha256": "7096712f7d5f74f49ea02e5844ec206ee953a680a2be55318ec01f65f436648e",
+      "source_sha256": "7096712f7d5f74f49ea02e5844ec206ee953a680a2be55318ec01f65f436648e"
+    },
+    "science/snapshots/6af83ec/src/tutoring_context/contexts.py": {
+      "authority": "git 6af83ec18f6777519597f948effd497a80618e85",
+      "original": "src/tutoring_context/contexts.py",
+      "selection": "Exact source bytes; freeze and E0b implementation records",
+      "sha256": "a28e5ff42390d5a6f831088ba03374411f59de92c75a73a5042c582af2617411",
+      "source_sha256": "a28e5ff42390d5a6f831088ba03374411f59de92c75a73a5042c582af2617411"
+    },
+    "science/snapshots/6af83ec/src/tutoring_context/dataset.py": {
+      "authority": "git 6af83ec18f6777519597f948effd497a80618e85",
+      "original": "src/tutoring_context/dataset.py",
+      "selection": "Exact source bytes; freeze and E0b implementation records",
+      "sha256": "0a135682e5992ade99873ae30212db66df57872c6c895b9da324552375366c4a",
+      "source_sha256": "0a135682e5992ade99873ae30212db66df57872c6c895b9da324552375366c4a"
+    },
+    "science/snapshots/6af83ec/src/tutoring_context/evaluation.py": {
+      "authority": "git 6af83ec18f6777519597f948effd497a80618e85",
+      "original": "src/tutoring_context/evaluation.py",
+      "selection": "Exact source bytes; E0b implementation record",
+      "sha256": "701cd7c318c97d0f4322d95066df8c23cb5e2b6faa63b24bd0112dd001b7c8b2",
+      "source_sha256": "701cd7c318c97d0f4322d95066df8c23cb5e2b6faa63b24bd0112dd001b7c8b2"
+    },
+    "science/snapshots/6af83ec/src/tutoring_context/preprocessing.py": {
+      "authority": "git 6af83ec18f6777519597f948effd497a80618e85",
+      "original": "src/tutoring_context/preprocessing.py",
+      "selection": "Exact source bytes; freeze and E0b implementation records",
+      "sha256": "7919b9eefa2937bd9de2739bf1922c6e3812abcef48e8a556c1613e27945b20e",
+      "source_sha256": "7919b9eefa2937bd9de2739bf1922c6e3812abcef48e8a556c1613e27945b20e"
+    },
+    "science/snapshots/6af83ec/src/tutoring_context/splitting.py": {
+      "authority": "git 6af83ec18f6777519597f948effd497a80618e85",
+      "original": "src/tutoring_context/splitting.py",
+      "selection": "Exact source bytes; freeze and E0b implementation records",
+      "sha256": "0f8695cd79b8d04b535ebe0a8f88ed7dd709cae8ef8fc929bf8063da9a3a0adf",
+      "source_sha256": "0f8695cd79b8d04b535ebe0a8f88ed7dd709cae8ef8fc929bf8063da9a3a0adf"
+    },
+    "science/snapshots/6af83ec/src/tutoring_context/validation.py": {
+      "authority": "git 6af83ec18f6777519597f948effd497a80618e85",
+      "original": "src/tutoring_context/validation.py",
+      "selection": "Exact source bytes; freeze and E0b implementation records",
+      "sha256": "5e827454c8cdaca1157e4f79dd653a2fe7a6aa458ed95f3d7c48d60bea375469",
+      "source_sha256": "5e827454c8cdaca1157e4f79dd653a2fe7a6aa458ed95f3d7c48d60bea375469"
+    },
+    "science/training/e0a.py": {
+      "authority": "git 145a36c4d072f452b1bf67022e7ce46632fa9a4a",
+      "original": "src/tutoring_context/e0a.py",
+      "selection": "byte copy",
+      "sha256": "0ed003d2d2f197d2cc704aa5a15146e9448eaf9193629d8030d7a4fdf8bb370b",
+      "source_sha256": "0ed003d2d2f197d2cc704aa5a15146e9448eaf9193629d8030d7a4fdf8bb370b"
+    },
+    "science/training/e0b.py": {
+      "authority": "git 6af83ec18f6777519597f948effd497a80618e85",
+      "original": "src/tutoring_context/e0b.py",
+      "selection": "byte copy",
+      "sha256": "e26ab07dd4e0e52733256454a5a86e01373f70293f42eb0e1e8ebf84a1142e1a",
+      "source_sha256": "e26ab07dd4e0e52733256454a5a86e01373f70293f42eb0e1e8ebf84a1142e1a"
+    },
+    "science/training/e1.py": {
+      "authority": "git 524dd7312ad06820887935ae8193373afd010e42",
+      "original": "src/tutoring_context/e1.py",
+      "selection": "byte copy",
+      "sha256": "eefa3394f100e84df16e6c9c3776db5d9be65f5264850f3938751639b32437fc",
+      "source_sha256": "eefa3394f100e84df16e6c9c3776db5d9be65f5264850f3938751639b32437fc"
+    },
+    "science/training/e1_l_probe.py": {
+      "authority": "git 449c3cf729df15eb2d9a10e029c89ce0d9e1ae16",
+      "original": "src/tutoring_context/e1_l_probe.py",
+      "selection": "byte copy",
+      "sha256": "827ca94b1d28ef9acb7a5b338bd3e81b3836c56f988222adf1fb431c1b85cf7f",
+      "source_sha256": "827ca94b1d28ef9acb7a5b338bd3e81b3836c56f988222adf1fb431c1b85cf7f"
+    },
+    "science/training/e1_p.py": {
+      "authority": "git 7d6985d2fb0ca0fa3a32a1dab86d9b5c6c327e9d",
+      "original": "src/tutoring_context/e1_p.py",
+      "selection": "byte copy",
+      "sha256": "ab6c6ac9db9edd49415c4e542c27b04287d72196481469a08223b3cde87d87c6",
+      "source_sha256": "ab6c6ac9db9edd49415c4e542c27b04287d72196481469a08223b3cde87d87c6"
+    },
+    "science/training/e2_data.py": {
+      "authority": "git 6da5b9b766d844edee656b129650dd9f9ed54ba9",
+      "original": "src/tutoring_context/e2_data.py",
+      "selection": "byte copy",
+      "sha256": "d6cac4beeb3359ea92b2e4f7f4f3cbfaa63910d48075828334309157bd388064",
+      "source_sha256": "d6cac4beeb3359ea92b2e4f7f4f3cbfaa63910d48075828334309157bd388064"
+    },
+    "science/training/e2r_training_data.py": {
+      "authority": "git 70d8c327eda647eb3d811545bb738b8566f66687",
+      "original": "src/tutoring_context/e2r_training_data.py",
+      "selection": "byte copy",
+      "sha256": "7fcb21d691608a581c5932a596ac591dc501dfb46b271288429720b01b700af7",
+      "source_sha256": "7fcb21d691608a581c5932a596ac591dc501dfb46b271288429720b01b700af7"
+    },
+    "science/training/e3_k2_encoding.py": {
+      "authority": "git 00ac32cbad28267a628fbb38fb782b9a44d92bcc",
+      "original": "src/tutoring_context/e3_k2_encoding.py",
+      "selection": "byte copy",
+      "sha256": "dfbdc064551902747ab1bb87f46968f5b8ee3ef93497190f2754c1c5f4850727",
+      "source_sha256": "dfbdc064551902747ab1bb87f46968f5b8ee3ef93497190f2754c1c5f4850727"
+    },
+    "science/training/e3_k4.py": {
+      "authority": "git be33e683a1500afe1bd2cab0aa488d3d23ff8e04",
+      "original": "src/tutoring_context/e3_k4.py",
+      "selection": "byte copy",
+      "sha256": "dc4c3b4f835ce3ada375f1a43c12a074e41d57fbc243608cb64cb2bb4e250807",
+      "source_sha256": "dc4c3b4f835ce3ada375f1a43c12a074e41d57fbc243608cb64cb2bb4e250807"
+    },
+    "science/training/e4_model.py": {
+      "authority": "git 8cb4bf7d14d45e6f3d90b4d73020d99ce77f2a9c",
+      "original": "src/tutoring_context/e4_model.py",
+      "selection": "byte copy",
+      "sha256": "3d0be1eac450dc7ebb05e60a15703fd469470e06970d4ff32b03ddda2bf44915",
+      "source_sha256": "3d0be1eac450dc7ebb05e60a15703fd469470e06970d4ff32b03ddda2bf44915"
+    }
+  },
+  "incident_v1_inventory": "9513c0f2ac182aea30251865370ea4976fa9611cd19150c36477410d6f862296",
+  "portable_command_source_sha256": "2f6965dd24987e7b64aef425fb6b5f29d4d1ff4ea7578d476355f9366bb6bfef",
+  "signed_protocol_sha256": "2771e1f1d201bca06b30557c64b2f58ffd81a80560da8e450f17c5ebfd652583"
+}
